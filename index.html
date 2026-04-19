@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>AI Multi-Cloud Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>🌐 Multi-Cloud AI Dashboard</h1>
+
+    <div class="container">
+
+        <!-- AWS -->
+        <div class="cloud">
+            <h2>☁️ AWS</h2>
+            <p>VMs: <span id="aws-vm">0</span></p>
+            <p>Storage: <span id="aws-storage">0</span> GB</p>
+            <p>DBs: <span id="aws-db">0</span></p>
+            <p>Cost: ₹<span id="aws-cost">0</span></p>
+
+            <button onclick="startVM('aws')">Start VM</button>
+            <button onclick="stopVM('aws')">Stop VM</button>
+            <button onclick="addStorage('aws')">Add Storage</button>
+            <button onclick="addDB('aws')">Add DB</button>
+        </div>
+
+        <!-- Azure -->
+        <div class="cloud">
+            <h2>🔷 Azure</h2>
+            <p>VMs: <span id="azure-vm">0</span></p>
+            <p>Storage: <span id="azure-storage">0</span> GB</p>
+            <p>DBs: <span id="azure-db">0</span></p>
+            <p>Cost: ₹<span id="azure-cost">0</span></p>
+
+            <button onclick="startVM('azure')">Start VM</button>
+            <button onclick="stopVM('azure')">Stop VM</button>
+            <button onclick="addStorage('azure')">Add Storage</button>
+            <button onclick="addDB('azure')">Add DB</button>
+        </div>
+
+        <!-- GCP -->
+        <div class="cloud">
+            <h2>🌐 GCP</h2>
+            <p>VMs: <span id="gcp-vm">0</span></p>
+            <p>Storage: <span id="gcp-storage">0</span> GB</p>
+            <p>DBs: <span id="gcp-db">0</span></p>
+            <p>Cost: ₹<span id="gcp-cost">0</span></p>
+
+            <button onclick="startVM('gcp')">Start VM</button>
+            <button onclick="stopVM('gcp')">Stop VM</button>
+            <button onclick="addStorage('gcp')">Add Storage</button>
+            <button onclick="addDB('gcp')">Add DB</button>
+        </div>
+
+    </div>
+
+    <h2>📊 Compare Usage</h2>
+    <button onclick="compare()">Compare</button>
+    <p id="comparison"></p>
+
+    <h2>📝 Activity Logs</h2>
+    <ul id="logs"></ul>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
